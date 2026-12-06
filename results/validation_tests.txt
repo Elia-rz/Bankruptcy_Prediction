@@ -1,0 +1,26 @@
+test_all_model_definitions_clone_without_shared_fitted_state (test_workflow.EstimatorTests.test_all_model_definitions_clone_without_shared_fitted_state) ... ok
+test_complete_pipeline_serialization_and_submission_order (test_workflow.EstimatorTests.test_complete_pipeline_serialization_and_submission_order) ... ok
+test_sparse_cluster_fallback_covers_every_row (test_workflow.EstimatorTests.test_sparse_cluster_fallback_covers_every_row) ... ok
+test_stacking_learns_from_raw_data_with_inner_pipelines (test_workflow.EstimatorTests.test_stacking_learns_from_raw_data_with_inner_pipelines) ... ok
+test_compact_tuning_finishes_before_holdout_evaluation (test_workflow.EvaluationTests.test_compact_tuning_finishes_before_holdout_evaluation) ... Comparing dummy on 2 development folds...
+Comparing logistic on 2 development folds...
+Selected logistic; evaluating the reserved holdout once...
+Refitting the selected model on all labeled rows for test prediction...
+Finished. Results: /tmp/tmpf76gvl9j/results
+ok
+test_end_to_end_has_disjoint_splits_and_valid_predictions (test_workflow.EvaluationTests.test_end_to_end_has_disjoint_splits_and_valid_predictions) ... Comparing dummy on 2 development folds...
+Comparing logistic on 2 development folds...
+Selected logistic; evaluating the reserved holdout once...
+Refitting the selected model on all labeled rows for test prediction...
+Finished. Results: /tmp/tmp0wn8q3nl/results
+ok
+test_invalid_labels_are_rejected (test_workflow.EvaluationTests.test_invalid_labels_are_rejected) ... ok
+test_recall_is_distinct_from_accuracy (test_workflow.EvaluationTests.test_recall_is_distinct_from_accuracy) ... ok
+test_inference_uses_training_state_and_is_batch_invariant (test_workflow.PreprocessingTests.test_inference_uses_training_state_and_is_batch_invariant) ... ok
+test_negative_correlation_and_constants_are_removed (test_workflow.PreprocessingTests.test_negative_correlation_and_constants_are_removed) ... ok
+test_rejects_target_and_missing_features_and_accepts_column_reordering (test_workflow.PreprocessingTests.test_rejects_target_and_missing_features_and_accepts_column_reordering) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.298s
+
+OK

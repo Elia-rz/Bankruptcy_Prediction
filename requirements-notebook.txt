@@ -1,0 +1,4 @@
+-r requirements.txt
+# Notebook UI dependencies; not needed for command-line training.
+jupyterlab>=4,<5
+ipykernel>=6,<8

@@ -1,0 +1,74 @@
+[
+  {
+    "original": "Group3_WS1_Eliarezaeian_Section3&4.ipynb",
+    "sha256": "fb70d62ab6153f6403b6050088a7db434aeba13819ee6f3cdf1b82f87057304f",
+    "new_location": null,
+    "treatment": "integrated into shared code; original notebook omitted from clean repository"
+  },
+  {
+    "original": "Group3_WS1_MatthewKearney_Section2_3.ipynb",
+    "sha256": "410042fee146b7380ed7115ac53e3e82cf937239ef83ef23484eb4cd0c917742",
+    "new_location": null,
+    "treatment": "integrated into shared code; original notebook omitted from clean repository"
+  },
+  {
+    "original": "Group3_WS1_NatalyJimenez_Section3&4.ipynb",
+    "sha256": "3747134580980b6918e1e51b696d4d97e66e3b5245453711ffb425df10167171",
+    "new_location": null,
+    "treatment": "integrated into shared code; original notebook omitted from clean repository"
+  },
+  {
+    "original": "Group3_WS1_Report.docx",
+    "sha256": "5703094e6d39c5afb6a0b18b816e14e39a98d6269ff5c217995aac9f56c1011d",
+    "new_location": "reports/original_course_report.docx",
+    "treatment": "unchanged copy"
+  },
+  {
+    "original": "Group3_WS1_Results.csv",
+    "sha256": "e047c66d650a41fed168a8546aa8c815385b90f3bdf53e231635821ac0720759",
+    "new_location": "data/reference/original_submission.csv",
+    "treatment": "unchanged copy"
+  },
+  {
+    "original": "Group3_WS1_Section2.ipynb",
+    "sha256": "1d2b2e0e0a3e0b545afd3b4de0d09f21f0fb4514c115fdb6ba29d4f054f8f9d4",
+    "new_location": null,
+    "treatment": "integrated into shared code; original notebook omitted from clean repository"
+  },
+  {
+    "original": "Group3_WS1_Section5.ipynb",
+    "sha256": "53bfb1f9649f5ff64b3018e0a0e3bc09919ad7888fad25547dd9538ec8658eb5",
+    "new_location": null,
+    "treatment": "integrated into shared code; original notebook omitted from clean repository"
+  },
+  {
+    "original": "Section1&2(Clusters).csv",
+    "sha256": "14d1aa072aae527665d37e28bf593f517b43771b15432b681e56d7c248f11483",
+    "new_location": "data/reference/original_training_clusters.csv",
+    "treatment": "unchanged copy"
+  },
+  {
+    "original": "cs559_spring24_project.pdf",
+    "sha256": "7ebfaa92ccf6053fede3849e9fdb49da3112014265c1c2f1ac7e2e3404200a1f",
+    "new_location": "reports/original_assignment.pdf",
+    "treatment": "unchanged copy"
+  },
+  {
+    "original": "pca.csv",
+    "sha256": "8834928c7c7caab696f077e8542a12ad0260ffe503e192c85187479b9d413f50",
+    "new_location": "data/reference/original_test_pca.csv",
+    "treatment": "unchanged copy"
+  },
+  {
+    "original": "test_data.csv",
+    "sha256": "eb8e3227146b3936a7acf6c9c6527ed5adb5939d4c744cb51433b933a1fb2d3b",
+    "new_location": "data/raw/test.csv",
+    "treatment": "unchanged copy"
+  },
+  {
+    "original": "train_data.csv",
+    "sha256": "2c532303e49d0f0add2af582a75f53c0689504ee82e2f5309431da6b8491b658",
+    "new_location": "data/raw/train.csv",
+    "treatment": "unchanged copy"
+  }
+]

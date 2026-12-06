@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional original model family; imported only when explicitly requested.
+xgboost>=2,<4

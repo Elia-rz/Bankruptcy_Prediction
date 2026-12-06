@@ -1,0 +1,64 @@
+{
+  "selected_model": "stacking_elia",
+  "selection_metric": "development CV bankruptcy recall",
+  "tie_breakers": [
+    "f1",
+    "average_precision"
+  ],
+  "random_state": 42,
+  "cv_folds": 3,
+  "holdout_fraction": 0.2,
+  "training_rows": 5807,
+  "development_rows": 4645,
+  "holdout_rows": 1162,
+  "test_rows": 1012,
+  "candidate_models": [
+    "dummy",
+    "logistic",
+    "svm",
+    "random_forest",
+    "stacking_elia",
+    "clustered_stacking"
+  ],
+  "tuning_enabled": false,
+  "chosen_parameters": {},
+  "all_candidate_parameters": {
+    "dummy": {},
+    "logistic": {},
+    "svm": {},
+    "random_forest": {},
+    "stacking_elia": {},
+    "clustered_stacking": {}
+  },
+  "holdout_metrics": {
+    "accuracy": 0.8700516351118761,
+    "recall": 0.9,
+    "precision": 0.19672131147540983,
+    "f1": 0.32286995515695066,
+    "average_precision": 0.574823214074345,
+    "roc_auc": 0.9496657754010696,
+    "true_negative": 975,
+    "false_positive": 147,
+    "false_negative": 4,
+    "true_positive": 36,
+    "rows": 1162,
+    "positive_rows": 40
+  },
+  "test_positive_predictions": 187,
+  "test_labels_available": false,
+  "source_sha256": {
+    "train.csv": "2c532303e49d0f0add2af582a75f53c0689504ee82e2f5309431da6b8491b658",
+    "test.csv": "eb8e3227146b3936a7acf6c9c6527ed5adb5939d4c744cb51433b933a1fb2d3b"
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "python": "3.12.16"
+  },
+  "model_class": "StackingClassifier",
+  "elapsed_seconds": 139.27
+}

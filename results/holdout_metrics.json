@@ -1,0 +1,15 @@
+{
+  "model": "stacking_elia",
+  "accuracy": 0.8700516351118761,
+  "recall": 0.9,
+  "precision": 0.19672131147540983,
+  "f1": 0.32286995515695066,
+  "average_precision": 0.574823214074345,
+  "roc_auc": 0.9496657754010696,
+  "true_negative": 975,
+  "false_positive": 147,
+  "false_negative": 4,
+  "true_positive": 36,
+  "rows": 1162,
+  "positive_rows": 40
+}
